@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix GitSync",
+  "description": "First Ps99 Gambling Site That Gives A Fuck.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
